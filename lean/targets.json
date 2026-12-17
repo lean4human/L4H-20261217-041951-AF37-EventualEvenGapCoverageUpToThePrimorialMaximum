@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-041951-AF37-EventualEvenGapCoverageUpToThePrimorialMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e2f0b267329f0d23b01cebe9e33f9c4ccaa2b1c3e8cc843831926f04242eae84",
+      "source": {
+        "revision": "f6bc698212af94a337b204b23d013f499167af5f",
+        "path": "README.md",
+        "sha256": "b5247b750e8ebed65f94dfbd783d44687c58d5655f605b9b47407ebd8b6bd121",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems no. 854, current commentary immediately below the main statement, sentence beginning “Erdős first thought that” and explicitly requiring sufficiently large indices.",
+        "prior_credit": "T. F. Bloom’s index attributes the eventual conjecture to Paul Erdős. In his 1986 article, Erdős credits Lacampagne and Selfridge with finding that the sixth primorial has maximum gap twenty-two and misses gap twenty. This refutes the assertion for every index from three onward. The eventual conjecture permits thresholds greater than six."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an integer $K\\ge 2$ such that, for every integer $k\\ge K$, every positive even integer $t\\le M_k$ belongs to $G_k$?",
+          "title": "Eventual coverage of every even gap up to the primorial maximum (Erdős Problem 854)",
+          "value": "A proof would show that sufficiently large primorials always realize every positive even gap through their own maximum. A disproof would show that some positive even gap up to the maximum is missing at arbitrarily large indices."
+        },
+        "zh": {
+          "statement": "是否存在整数 $K\\ge 2$，使得对每个整数 $k\\ge K$，每个不超过 $M_k$ 的正偶整数 $t$ 都属于 $G_k$？",
+          "title": "充分大素数连乘积的既约剩余系中最大间隔以内的偶间隔覆盖猜想（埃尔德什第 854 题）",
+          "value": "若命题成立，则每个充分大的素数连乘积都能实现不超过自身最大间隔的全部正偶间隔。若命题不成立，则无论给定多大的下标阈值，在该阈值或其后仍可找到缺少某个不超过自身最大间隔的正偶间隔的素数连乘积。"
+        }
+      }
+    }
+  }
 }
